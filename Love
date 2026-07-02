@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Rajalaxmi ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    h1 {
+      color: white;
+      font-size: 3rem;
+      text-align: center;
+      animation: glow 1.5s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px white; }
+      to { text-shadow: 0 0 30px red; }
+    }
+  </style>
+</head>
+<body>
+  <script>
+    window.onload = function () {
+      alert("❤️ I Love You Rajalaxmi ❤️");
+    };
+  </script>
+
+  <h1>❤️ I Love You Rajalaxmi ❤️</h1>
+</body>
+</html>
